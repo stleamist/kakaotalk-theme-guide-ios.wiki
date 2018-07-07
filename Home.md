@@ -28,7 +28,7 @@ https://www.kakaocorp.com/service/KakaoTalk
         <th>비고</th>
     </tr>
     <tr>
-        <td rowspan="5">ManifestStyle <br/>기본정보</td>
+        <td rowspan="5">[[ManifestStyle]] <br/>기본정보</td>
         <td>테마 ID</td>
         <td><code>-kakaotalk-theme-id</code></td>
         <td><code>com.kakao.talk.theme.apeachios</code></td>
