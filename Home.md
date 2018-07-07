@@ -18,3 +18,51 @@
 kakao.com > 서비스> 카카오톡 > 사용자테마 에서 원하시는 카카오톡 샘플테마를 다운로드 받으세요.
 https://www.kakaocorp.com/service/KakaoTalk
 
+## 변경 가능 리소스 확인
+<table>
+    <tr>
+        <th>스타일명</th>
+        <th>설명</th>
+        <th>요소</th>
+        <th>리소스명</th>
+        <th>비고</th>
+    </tr>
+    <tr>
+        <td rowspan="5">ManifestStyle <br/>기본정보</td>
+        <td>테마 ID</td>
+        <td><code>-kakaotalk-theme-id</code></td>
+        <td><code>com.kakao.talk.theme.apeachios</code></td>
+        <td>아이디명</td>
+    </tr>
+    <tr>
+        <td>테마 이름</td>
+        <td><code>-kakaotalk-theme-name</code></td>
+        <td><code>Apeach</code></td>
+        <td>이름</td>
+    </tr>
+    <tr>
+        <td>테마 버전</td>
+        <td><code>-kakaotalk-theme-version</code></td>
+        <td><code>6.4.0</code></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>테마 URL</td>
+        <td><code>-kakaotalk-theme-url</code></td>
+        <td><code>http://www.kakao.com</code></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>테마 제작자</td>
+        <td><code>-kakaotalk-author-name</code></td>
+        <td><code>Kakao Corp</code></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>테마 아이콘</td>
+        <td></td>
+        <td><code>commonIcoTheme.png</code></td>
+        <td>카카오톡 앱 테마리스트 노출<br/>162px * 162px</td>
+    </tr>
+</table>
