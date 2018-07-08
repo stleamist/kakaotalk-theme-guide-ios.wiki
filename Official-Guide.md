@@ -581,6 +581,994 @@
 </table>
 
 
+### 채팅 리스트
+<table>
+    <thead>
+        <tr>
+            <td>스타일명</td>
+            <td colspan="2">설명</td>
+            <td>요소</td>
+            <td>리소스명</td>
+            <td>비고</td>
+        </tr>
+    </thead>
+	<tbody>
+        <tr>
+            <td rowspan="16">TableViewCellStyle2-V4<br>채팅 목록 셀 스타일</td>
+            <td rowspan="2">1</td>
+            <td>선 색상</td>
+            <td>border-color</td>
+            <td>#F66C6C</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>선 투명도</td>
+            <td>border-alpha</td>
+            <td>0.3</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="4">2</td>
+            <td>텍스트 색상</td>
+            <td>-ios-text-color</td>
+            <td>#000000</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>텍스트 투명도</td>
+            <td>-ios-text-alpha 1.0;</td>
+            <td>0.85</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>텍스트 선택 색상</td>
+            <td>-ios-highlight-text-color</td>
+            <td>#000000</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>텍스트 선택 투명도</td>
+            <td>-ios-highlight-text-alpha</td>
+            <td>0.85</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="4">3</td>
+            <td>상세 텍스트 색상</td>
+            <td>-iso-detail-text-color</td>
+            <td>#000000</td>
+            <td rowspan="4">최근 대화</td>
+        </tr>
+        <tr>
+            <td>상세 텍스트 투명도</td>
+            <td>-ios-detail-text-alpha 0.5;</td>
+            <td>0.3</td>
+        </tr>
+        <tr>
+            <td>상세 텍스트 선택 색상</td>
+            <td>-ios-detail-highlight-text-color</td>
+            <td>#000000</td>
+        </tr>
+        <tr>
+            <td>상세 텍스트 선택 투명도</td>
+            <td>-ios-detail-highlight-text-alpha</td>
+            <td>0.5</td>
+        </tr>
+        <tr>
+            <td rowspan="2">4</td>
+            <td>시간 텍스트 색상</td>
+            <td>-ios-time-text-color</td>
+            <td>#FFA3A3</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>시간 텍스트 투명도</td>
+            <td>-ios-time-text-alpha</td>
+            <td>1.0</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="4">5</td>
+            <td>리스트 배경 색상</td>
+            <td>-ios-normal-background-color</td>
+            <td>#FFFFFF</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>리스트 배경 투명도</td>
+            <td>-iso-normal-background-alpha</td>
+            <td>0.0</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>리스트 배경 선택 색상</td>
+            <td>-ios-selected-background-color</td>
+            <td>#FFFFFF</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>리스트 배경 선택 투명도</td>
+            <td>-ios-selected-background-alpha</td>
+            <td>0.3</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="3">ChatBubbleStyle1-V4<br>채팅 탭 플로팅 메뉴</td>
+            <td rowspan="3">6</td>
+            <td>플로팅 버튼 배경</td>
+            <td>-ios-background-image</td>
+            <td>floatBgImage.png</td>
+            <td>채팅/친구 플로팅 동일</td>
+        </tr>
+        <tr>
+            <td>채팅시작 이미지</td>
+            <td>-ios-image</td>
+            <td>floatBtnChats.png</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>닫기 이미지</td>
+            <td>-ios-close-image</td>
+            <td>floatBtnClose.png</td>
+            <td>채팅/친구 플로팅 동일</td>
+        </tr>
+        <tr>
+            <td rowspan="2">BackgroundStyle4-V4<br>배경 이미지</td>
+            <td rowspan="2">7</td>
+            <td>배경 색상</td>
+            <td>background-color</td>
+            <td>#FFDEDE</td>
+            <td rowspan="2">두가지 모두 사용하면 이미지만 사용</td>
+        </tr>
+        <tr>
+            <td>배경 이미지</td>
+            <td>-ios-background-image</td>
+            <td>chatsBgImage.png</td>
+        </tr>
+    </tbody>
+</table>
+
+
+### 채팅방 - 입력 바 (스펙변경 7.0.0)
+<table>
+    <thead>
+        <tr>
+            <td>스타일명</td>
+            <td colspan="2">설명</td>
+            <td>요소</td>
+            <td>리소스명</td>
+            <td>비고</td>
+        </tr>
+    </thead>
+	<tbody>
+        <tr>
+            <td rowspan="7">ChatInputBarStyle-V4</td>
+            <td>1</td>
+            <td>입력창 배경</td>
+            <td>background-color</td>
+            <td>#FFFFFF</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="2">2</td>
+            <td>전송 버튼 배경 색상</td>
+            <td>-ios-send-normal-background-color</td>
+            <td>#FF7F7F</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>전송 버튼 선택 배경 색상</td>
+            <td>-ios-send-highlighted-background-color</td>
+            <td>#F7A4A4</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="2">3</td>
+            <td>전송 버튼 아이콘 색상</td>
+            <td>-ios-send-normal-foreground-color</td>
+            <td>#FFFFFF</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>전송 버튼 선택 아이콘 색상</td>
+            <td>-ios-send-highlighted-foreground-color</td>
+            <td>#FFFFFF</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="2">4</td>
+            <td>입력창 밖 옵션 버튼 색상</td>
+            <td>-ios-image</td>
+            <td>#F7A4A4</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>입력창 밖 옵션 버튼 선택 색상</td>
+            <td>-ios-image</td>
+            <td>#FBD2D2</td>
+            <td></td>
+        </tr>
+    </tbody>
+</table>
+
+
+### 채팅방
+<table>
+    <thead>
+        <tr>
+            <td>스타일명</td>
+            <td colspan="2">설명</td>
+            <td>요소</td>
+            <td>리소스명</td>
+            <td>비고</td>
+        </tr>
+    </thead>
+	<tbody>
+        <tr>
+            <td rowspan="10">ChatMessageCellStyle1-V4<br>말풍선 스타일 보낸 메세지 발신)</td>
+            <td rowspan="2">1</td>
+            <td>발신 배경 이미지</td>
+            <td>-ios-background-image</td>
+            <td>chatroomBgBubbleMe01.png, 16px 13px;</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>발신 선택 배경 이미지</td>
+            <td>-ios-selected-background-image</td>
+            <td>chatroomBgBubbleMe01Selected.png, 16px 13px;</td>
+            <td>롱 프레스</td>
+        </tr>
+        <tr>
+            <td rowspan="2">2</td>
+            <td>발신 연속 배경 이미지</td>
+            <td>-ios-group-background-image</td>
+            <td>chatroomBgBubbleMe02.png, 16px 13px;</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>발신 연속 선택 배경 이미지</td>
+            <td>-ios-group-selected-background-image</td>
+            <td>chatroomBgBubbleMe02Selected.png, 16px 13px;</td>
+            <td>롱 프레스</td>
+        </tr>
+        <tr>
+            <td rowspan="3">3</td>
+            <td>발신 텍스트 색상</td>
+            <td>-ios-text-color</td>
+            <td>#FFFFFF;</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>발신 텍스트 투명도</td>
+            <td>-ios-text-alpha</td>
+            <td>1.0</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>발신 텍스트 선택 색상</td>
+            <td>-ios-selected-text-color</td>
+            <td>#252525</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>발신 읽음 숫자 색상</td>
+            <td>-ios-unread-color</td>
+            <td>#F66C6C</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="2">6</td>
+            <td>발신 텍스트 위치</td>
+            <td>-ios-title-edgeinsets</td>
+            <td>8px 11px 6px 14px</td>
+            <td>top, left, bottom, right</td>
+        </tr>
+        <tr>
+            <td>발신 연속 텍스트 위치</td>
+            <td>-ios-group-title-edgeinsets</td>
+            <td>8px 11px 6px 14px</td>
+            <td>top, left, bottom, right</td>
+        </tr>
+        <tr>
+            <td rowspan="10">ChatMessageCellStyle2-V4<br>말풍선 스타일 받은 메세지 (수신)</td>
+            <td rowspan="2">7</td>
+            <td>수신 배경 이미지</td>
+            <td>-ios-background-image</td>
+            <td>chatroomBgBubbleRecieved01.png, 16px 15px</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>수신 선택 배경 이미지</td>
+            <td>-ios-selected-background-image</td>
+            <td>chatroomBgBubbleRecieved01Selected.png, 16px 15px;</td>
+            <td>롱 프레스</td>
+        </tr>
+        <tr>
+            <td rowspan="2">8</td>
+            <td>수신 연속 배경 이미지</td>
+            <td>-ios-group-background-image</td>
+            <td>chatroomBgBubbleRecieved02.png, 16px 13px</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>수신 연속 선택 배경 이미지</td>
+            <td>-ios-group-selected-background-image</td>
+            <td>chatroomBgBubbleRecieved01Selected.png, 16px 13px</td>
+            <td>롱 프레스</td>
+        </tr>
+        <tr>
+            <td rowspan="3">9</td>
+            <td>수신 텍스트 색상</td>
+            <td>-ios-text-color</td>
+            <td>#000000</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>수신 텍스트 투명도</td>
+            <td>-ios-text-alpha</td>
+            <td>0.85</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>수신 텍스트 선택 색상</td>
+            <td>-ios-selected-text-color</td>
+            <td>#252525</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>11</td>
+            <td>수신 읽음 숫자 색상</td>
+            <td>-ios-unread-color</td>
+            <td>#F66C6C</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="2">12</td>
+            <td>수신 텍스트 위치</td>
+            <td>-ios-title-edgeinsets</td>
+            <td>9px 14px 7px 11px</td>
+            <td>top, left, bottom, right</td>
+        </tr>
+        <tr>
+            <td>수신 연속 텍스트 위치</td>
+            <td>-ios-group-title-edgeinsets</td>
+            <td>7px 14px 6px 11px</td>
+            <td>top, left, bottom, right</td>
+        </tr>
+        <tr>
+            <td rowspan="2">BackgroundStyle5-V4<br>배경 이미지</td>
+            <td rowspan="2">13</td>
+            <td>배경 색상</td>
+            <td>background-color</td>
+            <td>#FFDEDE</td>
+            <td rowspan="2">두가지 모두 사용 하면 이미지만 사 용</td>
+        </tr>
+        <tr>
+            <td>배경 이미지</td>
+            <td>-ios-background-image</td>
+            <td>chatroomBgImage.png, 0px 0px</td>
+        </tr>
+    </tbody>
+</table>
+
+
+### 더보기
+<table>
+    <thead>
+        <tr>
+            <td>스타일명</td>
+            <td colspan="2">설명</td>
+            <td>요소</td>
+            <td>리소스명</td>
+            <td>비고</td>
+        </tr>
+    </thead>
+	<tbody>
+        <tr>
+            <td rowspan="10">MoreCellStyle1-V4<br>더보기 리스트</td>
+            <td rowspan="2">1</td>
+            <td>선 색상</td>
+            <td>border-color</td>
+            <td>#F66C6C</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>선 투명도</td>
+            <td>border-alpha</td>
+            <td>0.3</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="2">2</td>
+            <td>텍스트 색상</td>
+            <td>-ios-text-color</td>
+            <td>#000000</td>
+            <td rowspan="2">아이콘 색상 틴트</td>
+        </tr>
+        <tr>
+            <td>텍스트 투명도</td>
+            <td>-ios-text-alpha</td>
+            <td>0.85</td>
+        </tr>
+        <tr>
+            <td rowspan="2">3</td>
+            <td>상세 텍스트 색상</td>
+            <td>-ios-description-text-color</td>
+            <td>#FFFFFF</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>상세 텍스트 투명도</td>
+            <td>-ios-description-text-alpha</td>
+            <td>0.5</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="2">4</td>
+            <td>콘텐츠 박스 색상</td>
+            <td>-ios-normal-background-color</td>
+            <td>#FFFFFF</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>콘텐츠 박스 투명도</td>
+            <td>-ios-normal-background-alpha</td>
+            <td>0.2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="2">5</td>
+            <td>콘텐츠 박스 선택 색상</td>
+            <td>-ios-selected-background-color</td>
+            <td>#FFFFFF</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>콘텐츠 박스 선택 투명도</td>
+            <td>-ios-selected-background-alpha</td>
+            <td>0.5</td>
+            <td></td>
+        </tr>
+    </tbody>
+</table>
+
+
+### 채널 탭
+<table>
+    <thead>
+        <tr>
+            <td>스타일명</td>
+            <td colspan="2">설명</td>
+            <td>요소</td>
+            <td>리소스명</td>
+            <td>비고</td>
+        </tr>
+    </thead>
+	<tbody>
+        <tr>
+            <td rowspan="16">ChannelCellStyle1-V4<br>채널 탭 스타일</td>
+            <td rowspan="2">1</td>
+            <td>배경 색상</td>
+            <td>background-color</td>
+            <td>#FCBABA</td>
+            <td rowspan="2">두가지 모두 사용하면 이미지만 사용</td>
+        </tr>
+        <tr>
+            <td>배경 이미지</td>
+            <td>-ios-background-image</td>
+            <td>channelBgImage.png</td>
+        </tr>
+        <tr>
+            <td rowspan="2">2</td>
+            <td>선 색상</td>
+            <td>border-color</td>
+            <td>#252525</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>선 투명도</td>
+            <td>border-alpha</td>
+            <td>1.0</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="4">3</td>
+            <td>텍스트 색상</td>
+            <td>-ios-text-color</td>
+            <td>#252525</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>텍스트 투명도</td>
+            <td>-ios-text-alpha</td>
+            <td>1.0</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>선택 텍스트 색상</td>
+            <td>-ios-highlight-text-color</td>
+            <td>#FFFFFF</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>선택 텍스트 투명도</td>
+            <td>-ios-highlight-text-alpha</td>
+            <td>0.0</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="4">4</td>
+            <td>배경 색상</td>
+            <td>-ios-normal-background-color</td>
+            <td>#FFFFFF</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>배경 투명도</td>
+            <td>-ios-normal-background-alpha</td>
+            <td>0.3</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>선택 배경 색상</td>
+            <td>-ios-selected-background-color</td>
+            <td>#FFFFFF</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>선택 배경 투명도</td>
+            <td>-ios-selected-background-alpha</td>
+            <td>0.0</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="2">5</td>
+            <td>더보기 텍스트 색상</td>
+            <td>-ios-more-text-color</td>
+            <td>#FFFFFF</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>더보기 텍스트 투명도</td>
+            <td>-ios-more-text-alpha</td>
+            <td>0.3</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="2">6</td>
+            <td>더보기 배경 색상</td>
+            <td>-ios-more-background-color</td>
+            <td>#FFFFFF</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>더보기 선택 배경 투명도</td>
+            <td>-ios-more-text-alpha</td>
+            <td>0.3</td>
+            <td></td>
+        </tr>
+    </tbody>
+</table>
+
+
+### 찾기 *글로벌
+<table>
+    <thead>
+        <tr>
+            <td>스타일명</td>
+            <td colspan="2">설명</td>
+            <td>요소</td>
+            <td>리소스명</td>
+            <td>비고</td>
+        </tr>
+    </thead>
+	<tbody>
+        <tr>
+            <td rowspan="6">TableViewCellStyle4-1-V4<br>친구찾기 상단 탭</td>
+            <td rowspan="2">1</td>
+            <td>선 색상</td>
+            <td>border-color</td>
+            <td>FCBABA</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>선 색상 투명도</td>
+            <td>border-alpha</td>
+            <td>0.3</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="4">2</td>
+            <td>탭 배경 색상</td>
+            <td>-ios-normal-background-color:</td>
+            <td>#FFFFFF</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>탭 배경 투명도</td>
+            <td>-ios-normal-background-alpha</td>
+            <td>0.0</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>탭 선택 배경 색상</td>
+            <td>-ios-selected-background-color</td>
+            <td>#FFFFFF</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>탭 선택 배경 투명도</td>
+            <td>-ios-selected-background-alpha</td>
+            <td>0.3</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="2">RecommendeesFriendsHeaderButt onBarIconStyle1-V4<br>찾기 상단 탭 이미지</td>
+            <td>3</td>
+            <td>찾기 아이콘</td>
+            <td>-ios-idsearch-icon-image</td>
+            <td>findIcoID.png</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>QR코드 아이콘</td>
+            <td>-ios-qrcode-icon-image</td>
+            <td>findIcoQr.png</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="6">ButtonStyle6-V4<br>친구 추가 버튼</td>
+            <td rowspan="6">5</td>
+            <td>버튼 배경 이미지</td>
+            <td>-ios-background-image</td>
+            <td>findBtnBg.png</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>버튼 아이콘</td>
+            <td>-ios-image</td>
+            <td>findIcoAdd.png</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>텍스트 색상</td>
+            <td>-ios-text-color</td>
+            <td>#F66C6C</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>텍스트 투명도</td>
+            <td>-ios-text-alpha</td>
+            <td>1.0</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>텍스트 위치</td>
+            <td>-ios-title-edgeinsets:</td>
+            <td>1px 1px 1px 1px;</td>
+            <td>top, left, bottom, right</td>
+        </tr>
+        <tr>
+            <td>배경 위치</td>
+            <td>-ios-background-edgeinsets:</td>
+            <td>5px 5px 5px 5px</td>
+            <td>top, left, bottom, right</td>
+        </tr>
+        <tr>
+            <td rowspan="2">BackgroundStyle6-V4<br>배경이미지</td>
+            <td rowspan="2">6</td>
+            <td>배경 색상</td>
+            <td>background-color</td>
+            <td>#FFDEDE</td>
+            <td rowspan="2">두가지 모두 사용하면 이미지만 사용</td>
+        </tr>
+        <tr>
+            <td>배경 이미지</td>
+            <td>-ios-background-image</td>
+            <td>findBgImage.png</td>
+        </tr>
+    </tbody>
+</table>
+
+
+### 메세지 알림 바 > 새 메세지 알림
+<table>
+    <thead>
+        <tr>
+            <td>스타일명</td>
+            <td colspan="2">설명</td>
+            <td>요소</td>
+            <td>리소스명</td>
+            <td>비고</td>
+        </tr>
+    </thead>
+	<tbody>
+        <tr>
+            <td>MessageNotificationBarBackgroundStyle1-V4<br>배경 색상</td>
+            <td>1</td>
+            <td>새 메세지 배너 배경 색상</td>
+            <td>background-color</td>
+            <td>#FFDEDE</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="2">MessageNotificationBarNameLabelStyle1-V4<br>이름 텍스트 색상</td>
+            <td rowspan="2">2</td>
+            <td>이름 텍스트 색상</td>
+            <td>-ios-text-color</td>
+            <td>#000000</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>이름 텍스트 투명도</td>
+            <td>-ios-text-alpha</td>
+            <td>0.85</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="2">MessageNotificationBarMessageLabelStyle1-V4<br>내용 텍스트 색상</td>
+            <td rowspan="2">3</td>
+            <td>내용 텍스트 색상</td>
+            <td>-ios-text-color</td>
+            <td>#000000</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>내용 텍스트 투명도</td>
+            <td>-ios-text-alpha</td>
+            <td>0.85</td>
+            <td></td>
+        </tr>
+    </tbody>
+</table>
+
+
+### 메세지 알림 바 > 간편전달 완료 배너
+<table>
+    <thead>
+        <tr>
+            <td>스타일명</td>
+            <td colspan="2">설명</td>
+            <td>요소</td>
+            <td>리소스명</td>
+            <td>비고</td>
+        </tr>
+    </thead>
+	<tbody>
+        <tr>
+            <td>SimpleMessageNotificationBarBack groundStyle1-V4<br>배경 색상</td>
+            <td>1</td>
+            <td>배너 배경 색상</td>
+            <td>background-color</td>
+            <td>#ffffff</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="2">SimpleMessageNotificationBarNam eLabelStyle1-V4<br>이름 텍스트 색상</td>
+            <td rowspan="2">2</td>
+            <td>이름 텍스트 색상</td>
+            <td>-ios-text-color</td>
+            <td>#000000</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>이름 텍스트 투명도</td>
+            <td>-ios-text-alpha</td>
+            <td>0.85</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="2">SimpleMessageNotificationBarMess ageLabelStyle1-V4<br>내용 텍스트 색상</td>
+            <td rowspan="2">3</td>
+            <td>내용 텍스트 색상</td>
+            <td>-ios-text-color</td>
+            <td>#000000</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>내용 텍스트 투명도</td>
+            <td>-ios-text-alpha</td>
+            <td>0.7</td>
+            <td></td>
+        </tr>
+    </tbody>
+</table>
+
+
+### 잠금화면
+<table>
+    <thead>
+        <tr>
+            <td>스타일명</td>
+            <td colspan="2">설명</td>
+            <td>요소</td>
+            <td>리소스명</td>
+            <td>비고</td>
+        </tr>
+    </thead>
+	<tbody>
+        <tr>
+            <td rowspan="2">PasscodeBackgroundStyle1-V4<br>배경 이미지</td>
+            <td rowspan="2">1</td>
+            <td>배경 색상</td>
+            <td>background-color</td>
+            <td>#FFEB00</td>
+            <td rowspan="2">두가지 모두 사용하면 이미지만 사용</td>
+        </tr>
+        <tr>
+            <td>배경 이미지</td>
+            <td>-ios-background-image</td>
+            <td>passlockBgImage.png</td>
+        </tr>
+        <tr>
+            <td rowspan="5">PasscodeTitleLabelStyle1-V4<br>타이틀 텍스트</td>
+            <td rowspan="5">2</td>
+            <td>텍스트 색상</td>
+            <td>-ios-text-color</td>
+            <td>#D47B82</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>텍스트 투명도</td>
+            <td>-ios-text-alpha</td>
+            <td>1.0</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>텍스트 그림자 위치</td>
+            <td>-ios-text-shadow-offset</td>
+            <td>0px 0px</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>텍스트 그림자 색상</td>
+            <td>-ios-text-shadow-color</td>
+            <td>#000000</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>텍스트 그림자 투명도</td>
+            <td>-ios-text-shadow-alpha</td>
+            <td>0.0</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="5">PasscodeDescLabelStyle1-V4<br>내용 텍스트</td>
+            <td rowspan="5">3</td>
+            <td>텍스트 색상</td>
+            <td>-ios-text-color</td>
+            <td>#D47B82</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>텍스트 투명도</td>
+            <td>-ios-text-alpha</td>
+            <td>0.8</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>텍스트 그림자 위치</td>
+            <td>-ios-text-shadow-offset</td>
+            <td>0px 0px</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>텍스트 그림자 색상</td>
+            <td>-ios-text-shadow-color</td>
+            <td>#000000</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>텍스트 그림자 투명도</td>
+            <td>-ios-text-shadow-alpha</td>
+            <td>0.0</td>
+            <td></td>
+        </tr>
+    </tbody>
+</table>
+
+
+### 잠금화면 > 이미지&키패드
+<table>
+    <thead>
+        <tr>
+            <td>스타일명</td>
+            <td colspan="2">설명</td>
+            <td>요소</td>
+            <td>리소스명</td>
+            <td>비고</td>
+        </tr>
+    </thead>
+	<tbody>
+        <tr>
+            <td rowspan="15">PasscodeBulletAndKeypadStyle1-V4<br>비밀번호 이미지 키패드</td>
+            <td rowspan="5">1</td>
+            <td rowspan="5">입력됨</td>
+            <td>-ios-bullet-first-image</td>
+            <td>passlockIcoImage01Selected.png</td>
+            <td>일괄적용</td>
+        </tr>
+        <tr>
+            <td>-ios-bullet-first-image</td>
+            <td>passlockIcoImage01Selected.png</td>
+            <td rowspan="4">개별 적용</td>
+        </tr>
+        <tr>
+            <td>-ios-bullet-second-image</td>
+            <td>passlockIcoImage02Selected.png</td>
+        </tr>
+        <tr>
+            <td>-ios-bullet-third-image</td>
+            <td>passlockIcoImage03Selected.png</td>
+        </tr>
+        <tr>
+            <td>-ios-bullet-fourth-image</td>
+            <td>passlockIcoImage04Selected.png</td>
+        </tr>
+        <tr>
+            <td rowspan="5">2</td>
+            <td rowspan="5">미입력</td>
+            <td>-ios-bullet-first-normal-image</td>
+            <td>passlockIcoImage01.png</td>
+            <td>일괄적용</td>
+        </tr>
+        <tr>
+            <td>-ios-bullet-first-normal-image</td>
+            <td>passlockIcoImage01.png</td>
+            <td rowspan="4">개별 적용</td>
+        </tr>
+        <tr>
+            <td>-ios-bullet-second-normal-image</td>
+            <td>passlockIcoImage02.png</td>
+        </tr>
+        <tr>
+            <td>-ios-bullet-third-normal-image</td>
+            <td>passlockIcoImage03.png</td>
+        </tr>
+        <tr>
+            <td>-ios-bullet-fourth-normal-image</td>
+            <td>passlockIcoImage04.png</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>키패드 배경 색상</td>
+            <td>-ios-keypad-background-color</td>
+            <td>#FFFFFF</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="2">4</td>
+            <td>숫자 색상</td>
+            <td>-ios-keypad-text-normal-color</td>
+            <td>#D47B82</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>키패드 숫자 투명도</td>
+            <td>-ios-keypad-text-normal-alpha</td>
+            <td>1.0</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>삭제버튼</td>
+            <td>-ios-keypad—delete-normal-image</td>
+            <td>passlockIcoDelete.png</td>
+            <td>선택프레스 36pt * 36pt</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>선택 배경 이미지</td>
+            <td>-ios-keypad-number-highlight-image</td>
+            <td>passlockBgKeypadSelected.png</td>
+            <td>선택프레스 66pt * 66pt</td>
+        </tr>
+    </tbody>
+</table>
+
+
 ## STEP3 리소스 수정
 ### 1) 테마명 변경하기
 `KakaoTalk.css` 파일의 최상단에 있는 `ManifestStyle`의 요소에 테마이름, 테마 버전, 테마 URL, 제작자 이름 등 붉은색으로 표시된 부분을 자신이 제작한  테마에 맞게 수정하시면 됩니다.  
