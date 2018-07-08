@@ -25,19 +25,19 @@
 - [[ChannelCellStyle]]
 - [[ChatBubbleStyle]]
 - [[ChatInputBarStyle]]
-    - [[ChatInputBarSendButtonNormalStyle]] (deprecated)
-    - [[ChatInputBarSendButtonHighlightedStyle]] (deprecated)
-    - [[ChatInputBarSendButtonDisabledStyle]] (deprecated)
-    - [[ChatInputBarSendButtonVoiceTalkNormalStyle]] (deprecated)
-    - [[ChatInputBarSendButtonVoiceTalkDisableStyle]] (deprecated)
-    - [[ChatInputBarSendButtonVoiceMessageNormalStyle]] (deprecated)
-    - [[ChatInputBarSendButtonBotGuideNormalStyle]] (deprecated)
-    - [[ChatInputBarKeyboardMenuButtonNormalStyle]] (deprecated)
-    - [[ChatInputBarCloseMenuButtonNormalStyle]] (deprecated)
-    - [[ChatInputBarPlusFriendHomeButtonNormalStyle]] (deprecated)
+    - ~~[[ChatInputBarSendButtonNormalStyle]]~~ (deprecated)
+    - ~~[[ChatInputBarSendButtonHighlightedStyle]]~~ (deprecated)
+    - ~~[[ChatInputBarSendButtonDisabledStyle]]~~ (deprecated)
+    - ~~[[ChatInputBarSendButtonVoiceTalkNormalStyle]]~~ (deprecated)
+    - ~~[[ChatInputBarSendButtonVoiceTalkDisableStyle]]~~ (deprecated)
+    - ~~[[ChatInputBarSendButtonVoiceMessageNormalStyle]]~~ (deprecated)
+    - ~~[[ChatInputBarSendButtonBotGuideNormalStyle]]~~ (deprecated)
+    - ~~[[ChatInputBarKeyboardMenuButtonNormalStyle]]~~ (deprecated)
+    - ~~[[ChatInputBarCloseMenuButtonNormalStyle]]~~ (deprecated)
+    - ~~[[ChatInputBarPlusFriendHomeButtonNormalStyle]]~~ (deprecated)
 - [[ChatMessageCellStyle]]
 - [[DefaultProfileStyle]]
-- [[ForwardBarStyle]] (deprecated)
+- ~~[[ForwardBarStyle]]~~ (deprecated)
 - [[FriendBubbleStyle]]
 - [[ManifestStyle]]
 - [[MessageNotificationBarBackgroundStyle]]
@@ -45,10 +45,10 @@
 - [[MessageNotificationBarMessageLabelStyle]]
 - [[MoreBackgroundStyle]]
 - [[MoreCellStyle]]
-- [[MoreIconSetStyle]] (deprecated)
+- ~~[[MoreIconSetStyle]]~~ (deprecated)
 - [[NavigationBarStyle]]
 - [[NavigationItemTitleStyle]]
-- [[ObjStyle]] (deprecated)
+- ~~[[ObjStyle]]~~ (deprecated)
 - [[PasscodeBackgroundStyle]]
 - [[PasscodeTitleLabelStyle]]
 - [[PasscodeDescLabelStyle]]
@@ -64,4 +64,4 @@
 - [[TableViewCellStyle]]
 - [[TableViewSectionHeaderStyle]]
 - [[TextFieldStyle]]
-- [[UserSelectBarCloseButtonStyle]] (deprecated)
+- ~~[[UserSelectBarCloseButtonStyle]]~~ (deprecated)
