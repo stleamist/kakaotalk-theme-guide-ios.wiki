@@ -1,68 +1,6 @@
 # 카카오톡 테마 가이드 - iOS
 
-버전: 2018/01/03
+[[Official Guide]]
 
-## 사용자 테마 설명 및 체크포인트
-### 카카오톡 사용자 테마란?
-테마는 카카오톡의 친구리스트, 대화방 말풍선, 폰트 색상 등 카카오톡의 주요화면 이미지와 색깔을 자신의 취향에 맞게 변경 할 수 있도록 하는 기능입니다.  
-우리 가족이 담긴 소중한 사진, 내가 만든 개성있는 캐릭터로 나만의 테마를 만들어 보세요!
-
-
-### 사용자테마 제작 체크포인트
-- 카카오톡 5.1.0 이상 부터 지원합니다.
-- kakaoTalk.css 파일명은 변경불가
-- 이미지는 3GS와 4이상의 레티나 사이즈로 2가지 제작
-- 최종 테마 파일은 반드시 .ktheme 확장자로 저장
-
-### 사용자테마 파일 다운로드
-kakao.com > 서비스> 카카오톡 > 사용자테마 에서 원하시는 카카오톡 샘플테마를 다운로드 받으세요.
-https://www.kakaocorp.com/service/KakaoTalk
-
-## 변경 가능 리소스 확인
-<table>
-    <tr>
-        <th>스타일명</th>
-        <th>설명</th>
-        <th>요소</th>
-        <th>리소스명</th>
-        <th>비고</th>
-    </tr>
-    <tr>
-        <td rowspan="5">[[ManifestStyle]] <br/>기본정보</td>
-        <td>테마 ID</td>
-        <td><code>-kakaotalk-theme-id</code></td>
-        <td><code>com.kakao.talk.theme.apeachios</code></td>
-        <td>아이디명</td>
-    </tr>
-    <tr>
-        <td>테마 이름</td>
-        <td><code>-kakaotalk-theme-name</code></td>
-        <td><code>Apeach</code></td>
-        <td>이름</td>
-    </tr>
-    <tr>
-        <td>테마 버전</td>
-        <td><code>-kakaotalk-theme-version</code></td>
-        <td><code>6.4.0</code></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>테마 URL</td>
-        <td><code>-kakaotalk-theme-url</code></td>
-        <td><code>http://www.kakao.com</code></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>테마 제작자</td>
-        <td><code>-kakaotalk-author-name</code></td>
-        <td><code>Kakao Corp</code></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td>테마 아이콘</td>
-        <td></td>
-        <td><code>commonIcoTheme.png</code></td>
-        <td>카카오톡 앱 테마리스트 노출<br/>162px * 162px</td>
-    </tr>
-</table>
+## Selectors
+- [[ManifestStyle]]
