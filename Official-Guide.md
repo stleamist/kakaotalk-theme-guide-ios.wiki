@@ -532,6 +532,55 @@
 </table>
 
 
+### 친구&찾기 리스트
+<table>
+    <thead>
+        <tr>
+            <td>스타일명</td>
+            <td colspan="2">설명</td>
+            <td>요소</td>
+            <td>리소스명</td>
+            <td>비고</td>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan="3">FriendBubbleStyle1-V4<br>친구 탭 플로팅 버튼</td>
+            <td rowspan="3">1</td>
+            <td>플로팅 버튼 배경</td>
+            <td>-ios-background-image</td>
+            <td>floatBgImage.png</td>
+            <td>채팅/친구 플로팅 동일</td>
+        </tr>
+        <tr>
+            <td>친구추가 이미지</td>
+            <td>-ios-image</td>
+            <td>floatBtnFriends.png</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>닫기 이미지</td>
+            <td>-ios-close-image</td>
+            <td>floatBtnClose.png</td>
+            <td>채팅/친구 플로팅 동일</td>
+        </tr>
+        <tr>
+            <td rowspan="2">BackgroundStyle3-V4<br>배경 이미지</td>
+            <td rowspan="2">2</td>
+            <td>배경 색상</td>
+            <td>background-color</td>
+            <td>#FFDEDE</td>
+            <td rowspan="2">두가지 모두 사용하면 이미지만 사용</td>
+        </tr>
+        <tr>
+            <td>배경 이미지</td>
+            <td>-ios-background-image</td>
+            <td>friendsBgImage.png</td>
+        </tr>
+    </tbody>
+</table>
+
+
 ## STEP3 리소스 수정
 ### 1) 테마명 변경하기
 `KakaoTalk.css` 파일의 최상단에 있는 `ManifestStyle`의 요소에 테마이름, 테마 버전, 테마 URL, 제작자 이름 등 붉은색으로 표시된 부분을 자신이 제작한  테마에 맞게 수정하시면 됩니다.  
