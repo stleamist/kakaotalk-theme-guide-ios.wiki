@@ -1239,7 +1239,7 @@
             <td></td>
         </tr>
         <tr>
-            <td rowspan="6">[[ButtonStyle6-V4]]<br>친구 추가 버튼</td>
+            <td rowspan="6">[[ButtonStyle6-V4|ButtonStyle#buttonstyle6-v4]]<br>친구 추가 버튼</td>
             <td rowspan="6">5</td>
             <td>버튼 배경 이미지</td>
             <td>-ios-background-image</td>
