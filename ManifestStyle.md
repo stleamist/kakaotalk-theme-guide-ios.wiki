@@ -1,4 +1,5 @@
 # `ManifestStyle `
+KakaoTalk for iOS **3.0.4+**
 ``` css
 ManifestStyle {
     -kakaotalk-theme-id:      url('com.kakao.talk.theme.ThemeName');                          /* 테마 식별자 */
