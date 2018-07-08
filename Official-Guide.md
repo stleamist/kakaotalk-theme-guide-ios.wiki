@@ -176,4 +176,23 @@
         <td><code>1.0</code></td>
         <td></td>
     </tr>
+    <tr>
+        <td rowspan="4">[[TabBarItemStyle1-V4]]<br/>탭 메뉴 아이템</td>
+        <td rowspan="3">2</td>
+        <td>배경 이미지</td>
+        <td><code>-ios-background-image</code></td>
+        <td><code>tabBgImage.png</code></td>
+        <td><strong>높이 49pt 고정 (필수)</strong><br/>*stretchable image</td>
+    </tr>
+    <tr>
+        <td>가로 1타입</td>
+        <td><code>-ios-landscape-background-image</code></td>
+        <td><code>tabBgImageLandscape01.png</code></td>
+        <td rowspan="2">배경 이미지로 제작시</td>
+    </tr>
+    <tr>
+        <td>가로 2타입</td>
+        <td><code>-ios-landscape-568h-background-image</code></td>
+        <td><code>tabBgImageLandscape02.png</code></td>
+    </tr>
 </table>
