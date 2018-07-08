@@ -178,7 +178,7 @@
         <td></td>
     </tr>
     <tr>
-        <td rowspan="4">[[TabBarItemStyle1-V4]]<br/>탭 메뉴 아이템</td>
+        <td rowspan="17">[[TabBarItemStyle1-V4]]<br/>탭 메뉴 아이템</td>
         <td rowspan="3">2</td>
         <td>배경 이미지</td>
         <td><code>-ios-background-image</code></td>
@@ -195,6 +195,94 @@
         <td>가로 2타입</td>
         <td><code>-ios-landscape-568h-background-image</code></td>
         <td><code>tabBgImageLandscape02.png</code></td>
+    </tr>
+    <tr>
+        <td rowspan="2">3</td>
+        <td>친구 탭</td>
+        <td><code>-ios-friends-normal-icon-image</code></td>
+        <td><code>tabIcoFriends.png</code></td>
+        <td rowspan="2">아이콘 높이가 탭바 배 경보다 크지 않게 제작 권장</td>
+    </tr>
+    <tr>
+        <td>친구 탭 선택</td>
+        <td><code>-ios-friends-selected-icon-image</code></td>
+        <td><code>tabIcoFriendsSelected.png</code></td>
+    </tr>
+    <tr>
+        <td rowspan="2">4</td>
+        <td>채팅 탭</td>
+        <td><code>-ios-chats-normal-icon-image</code></td>
+        <td><code>tabIcoChats.png</code></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>채팅 탭 선택</td>
+        <td><code>-ios-chats-selected-icon-image</code></td>
+        <td><code>tabIcoChatsSelected.png</code></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">5</td>
+        <td>채널 탭</td>
+        <td><code>-ios-channel-normal-icon-image</code></td>
+        <td><code>tabIcoChannel.png</code></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>채널 탭 선택</td>
+        <td><code>-ios-channel-selected-icon-image</code></td>
+        <td><code>tabIcoChannelSelected.png</code></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">6</td>
+        <td>찾기</td>
+        <td><code>-ios-recommendees-normal-icon-image</code></td>
+        <td><code>tabIcoFind.png</code></td>
+        <td rowspan="2">글로벌 (3탭)</td>
+    </tr>
+    <tr>
+        <td>찾기 탭 선택</td>
+        <td><code>-ios-recommendees-selected-icon-image</code></td>
+        <td><code>tabIcoFindSelected.png</code></td>
+    </tr>
+    <tr>
+        <td rowspan="2">7</td>
+        <td>피코마 탭 (만화)</td>
+        <td><code>-ios-piccoma-normal-icon-image</code></td>
+        <td><code>tabIcoPiccoma.png</code></td>
+        <td rowspan="2">일본 (3탭)</td>
+    </tr>
+    <tr>
+        <td>피코마 탭 (만화) 선택</td>
+        <td><code>-ios-piccoma-selected-icon-image</code></td>
+        <td><code>tabIcoPiccomaSelected.png</code></td>
+    </tr>
+    <tr>
+        <td rowspan="2">8</td>
+        <td>게임 탭</td>
+        <td><code>-ios-game-normal-icon-image</code></td>
+        <td><code>tabIcoGamecenter.png</code></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>게임 탭 선택</td>
+        <td><code>-ios-game-selected-icon-image</code></td>
+        <td><code>tabIcoGamecenterSelected.png</code></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2">9</td>
+        <td>더보기 탭</td>
+        <td><code>-ios-more-normal-icon-image</code></td>
+        <td><code>tabIcoMore.png</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>더보기 탭 선택</td>
+        <td><code>-ios-more-selected-icon-image</code></td>
+        <td><code>tabIcoMoreSelected.png</code></td>
+        <td></td>
     </tr>
 </table>
 
