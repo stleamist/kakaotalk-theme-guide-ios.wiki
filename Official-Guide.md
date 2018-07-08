@@ -25,353 +25,373 @@
 ## STEP2 변경 가능 리소스 확인
 ### 테마정보
 <table>
-    <tr>
-        <th>스타일명</th>
-        <th>설명</th>
-        <th>요소</th>
-        <th>리소스명</th>
-        <th>비고</th>
-    </tr>
-    <tr>
-        <td rowspan="5">[[ManifestStyle]]<br>기본정보</td>
-        <td>테마 ID</td>
-        <td><code>-kakaotalk-theme-id</code></td>
-        <td><code>com.kakao.talk.theme.apeachios</code></td>
-        <td>아이디명</td>
-    </tr>
-    <tr>
-        <td>테마 이름</td>
-        <td><code>-kakaotalk-theme-name</code></td>
-        <td><code>Apeach</code></td>
-        <td>름</td>
-    </tr>
-    <tr>
-        <td>테마 버전</td>
-        <td><code>-kakaotalk-theme-version</code></td>
-        <td><code>6.4.0</code></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>테마 URL</td>
-        <td><code>-kakaotalk-theme-url</code></td>
-        <td><code>http://www.kakao.com</code></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>테마 제작자</td>
-        <td><code>-kakaotalk-author-name</code></td>
-        <td><code>Kakao Corp</code></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td>테마 아이콘</td>
-        <td></td>
-        <td><code>commonIcoTheme.png</code></td>
-        <td>카카오톡 앱 테마리스트 노출<br>162px * 162px</td>
-    </tr>
+	<thead>
+	    <tr>
+	        <th>스타일명</th>
+	        <th>설명</th>
+	        <th>요소</th>
+	        <th>리소스명</th>
+	        <th>비고</th>
+	    </tr>
+	</thead>
+	<tbody>
+	    <tr>
+	        <td rowspan="5">[[ManifestStyle]]<br>기본정보</td>
+	        <td>테마 ID</td>
+	        <td><code>-kakaotalk-theme-id</code></td>
+	        <td><code>com.kakao.talk.theme.apeachios</code></td>
+	        <td>아이디명</td>
+	    </tr>
+	    <tr>
+	        <td>테마 이름</td>
+	        <td><code>-kakaotalk-theme-name</code></td>
+	        <td><code>Apeach</code></td>
+	        <td>름</td>
+	    </tr>
+	    <tr>
+	        <td>테마 버전</td>
+	        <td><code>-kakaotalk-theme-version</code></td>
+	        <td><code>6.4.0</code></td>
+	        <td></td>
+	    </tr>
+	    <tr>
+	        <td>테마 URL</td>
+	        <td><code>-kakaotalk-theme-url</code></td>
+	        <td><code>http://www.kakao.com</code></td>
+	        <td></td>
+	    </tr>
+	    <tr>
+	        <td>테마 제작자</td>
+	        <td><code>-kakaotalk-author-name</code></td>
+	        <td><code>Kakao Corp</code></td>
+	        <td></td>
+	    </tr>
+	    <tr>
+	        <td></td>
+	        <td>테마 아이콘</td>
+	        <td></td>
+	        <td><code>commonIcoTheme.png</code></td>
+	        <td>카카오톡 앱 테마리스트 노출<br>162px * 162px</td>
+	    </tr>
+	</tbody>
 </table>
 
 ### 네비게이션 바
 <table>
-    <tr>
-        <th>스타일명</th>
-        <th colspan="2">설명</th>
-        <th>요소</th>
-        <th>리소스명</th>
-        <th>비고</th>
-    </tr>
-    <tr>
-        <td rowspan="4">[[NavigationBarStyle1-V4|NavigationBarStyle#navigationbarstyle1-v4]]<br>상단 타이틀 배경</td>
-        <td rowspan="4">1</td>
-        <td>배경색상</td>
-        <td><code>background-color</code></td>
-        <td><code>#FFDEDE</code></td>
-        <td rowspan="2">두가지 모두 사용하면 이미지만 사용</td>
-    </tr>
-    <tr>
-        <td>배경 이미지</td>
-        <td><code>-ios-background-image</code></td>
-        <td><code>navibarBgImage.png</code></td>
-    </tr>
-    <tr>
-        <td>세로 1타입</td>
-        <td><code>-ios-landscape-568h-background-image</code></td>
-        <td><code>navibarBgImageLandscape01.png</code></td>
-        <td>배경 이미지로 제작시</td>
-    </tr>
-    <tr>
-        <td>세로 2타입</td>
-        <td><code>-ios-landscape-background-image</code></td>
-        <td><code>navibarBgImageLandscape02.png</code></td>
-        <td>배경 이미지로 제작시</td>
-    </tr>
-    <tr>
-        <td rowspan="2">[[NavigationItemTitleStyle1-V4]]<br>상단 타이틀/버튼 색상</td>
-        <td rowspan="2">2</td>
-        <td>타이틀<br>좌,우 버튼색상</td>
-        <td><code>-ios-text-color</code></td>
-        <td><code>#000000</code></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>텍스트 투명도</td>
-        <td><code>-ios-text-alpha</code></td>
-        <td><code>0.85</code></td>
-        <td></td>
-    </tr>
+	<thead>
+	    <tr>
+	        <th>스타일명</th>
+	        <th colspan="2">설명</th>
+	        <th>요소</th>
+	        <th>리소스명</th>
+	        <th>비고</th>
+	    </tr>
+	</thead>
+	<tbody>
+	    <tr>
+	        <td rowspan="4">[[NavigationBarStyle1-V4|NavigationBarStyle#navigationbarstyle1-v4]]<br>상단 타이틀 배경</td>
+	        <td rowspan="4">1</td>
+	        <td>배경색상</td>
+	        <td><code>background-color</code></td>
+	        <td><code>#FFDEDE</code></td>
+	        <td rowspan="2">두가지 모두 사용하면 이미지만 사용</td>
+	    </tr>
+	    <tr>
+	        <td>배경 이미지</td>
+	        <td><code>-ios-background-image</code></td>
+	        <td><code>navibarBgImage.png</code></td>
+	    </tr>
+	    <tr>
+	        <td>세로 1타입</td>
+	        <td><code>-ios-landscape-568h-background-image</code></td>
+	        <td><code>navibarBgImageLandscape01.png</code></td>
+	        <td>배경 이미지로 제작시</td>
+	    </tr>
+	    <tr>
+	        <td>세로 2타입</td>
+	        <td><code>-ios-landscape-background-image</code></td>
+	        <td><code>navibarBgImageLandscape02.png</code></td>
+	        <td>배경 이미지로 제작시</td>
+	    </tr>
+	    <tr>
+	        <td rowspan="2">[[NavigationItemTitleStyle1-V4]]<br>상단 타이틀/버튼 색상</td>
+	        <td rowspan="2">2</td>
+	        <td>타이틀<br>좌,우 버튼색상</td>
+	        <td><code>-ios-text-color</code></td>
+	        <td><code>#000000</code></td>
+	        <td></td>
+	    </tr>
+	    <tr>
+	        <td>텍스트 투명도</td>
+	        <td><code>-ios-text-alpha</code></td>
+	        <td><code>0.85</code></td>
+	        <td></td>
+	    </tr>
+	</tbody>
 </table>
 
 ### 검색 바
 <table>
-    <tr>
-        <th>스타일명</th>
-        <th colspan="2">설명</th>
-        <th>요소</th>
-        <th>리소스명</th>
-        <th>비고</th>
-    </tr>
-    <tr>
-        <td>[[SearchBarStyle1-V4]]<br>검색 바</td>
-        <td>1</td>
-        <td>배경색상</td>
-        <td><code>background-color</code></td>
-        <td><code>#FFDEDE</code></td>
-        <td></td>
-    </tr>
+	<thead>
+	    <tr>
+	        <th>스타일명</th>
+	        <th colspan="2">설명</th>
+	        <th>요소</th>
+	        <th>리소스명</th>
+	        <th>비고</th>
+	    </tr>
+	</thead>
+	<tbody>
+	    <tr>
+	        <td>[[SearchBarStyle1-V4]]<br>검색 바</td>
+	        <td>1</td>
+	        <td>배경색상</td>
+	        <td><code>background-color</code></td>
+	        <td><code>#FFDEDE</code></td>
+	        <td></td>
+	    </tr>
+	</tbody>
 </table>
 
 ### 탭 메뉴
 <table>
-    <tr>
-        <th>스타일명</th>
-        <th colspan="2">설명</th>
-        <th>요소</th>
-        <th>리소스명</th>
-        <th>비고</th>
-    </tr>
-    <tr>
-        <td rowspan="4">[[TabBarTitleStyle1-V4]]<br>탭 메뉴 텍스트</td>
-        <td rowspan="4">1</td>
-        <td>텍스트 색상</td>
-        <td><code>-ios-text-color</code></td>
-        <td><code>#FEC7C7</code></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>텍스트 투명도</td>
-        <td><code>-ios-text-alpha 1.0;</code></td>
-        <td><code>1.0</code></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>텍스트 선택 컬러</td>
-        <td><code>-ios-selected-text-color #E67373;</code></td>
-        <td><code>#E67373</code></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>텍스트 선택 투명도</td>
-        <td><code>-ios-selected-text-alpha 1.0;</code></td>
-        <td><code>1.0</code></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td rowspan="17">[[TabBarItemStyle1-V4]]<br>탭 메뉴 아이템</td>
-        <td rowspan="3">2</td>
-        <td>배경 이미지</td>
-        <td><code>-ios-background-image</code></td>
-        <td><code>tabBgImage.png</code></td>
-        <td><strong>높이 49pt 고정 (필수)</strong><br>*stretchable image</td>
-    </tr>
-    <tr>
-        <td>가로 1타입</td>
-        <td><code>-ios-landscape-background-image</code></td>
-        <td><code>tabBgImageLandscape01.png</code></td>
-        <td rowspan="2">배경 이미지로 제작시</td>
-    </tr>
-    <tr>
-        <td>가로 2타입</td>
-        <td><code>-ios-landscape-568h-background-image</code></td>
-        <td><code>tabBgImageLandscape02.png</code></td>
-    </tr>
-    <tr>
-        <td rowspan="2">3</td>
-        <td>친구 탭</td>
-        <td><code>-ios-friends-normal-icon-image</code></td>
-        <td><code>tabIcoFriends.png</code></td>
-        <td rowspan="2">아이콘 높이가 탭바 배 경보다 크지 않게 제작 권장</td>
-    </tr>
-    <tr>
-        <td>친구 탭 선택</td>
-        <td><code>-ios-friends-selected-icon-image</code></td>
-        <td><code>tabIcoFriendsSelected.png</code></td>
-    </tr>
-    <tr>
-        <td rowspan="2">4</td>
-        <td>채팅 탭</td>
-        <td><code>-ios-chats-normal-icon-image</code></td>
-        <td><code>tabIcoChats.png</code></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>채팅 탭 선택</td>
-        <td><code>-ios-chats-selected-icon-image</code></td>
-        <td><code>tabIcoChatsSelected.png</code></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td rowspan="2">5</td>
-        <td>채널 탭</td>
-        <td><code>-ios-channel-normal-icon-image</code></td>
-        <td><code>tabIcoChannel.png</code></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>채널 탭 선택</td>
-        <td><code>-ios-channel-selected-icon-image</code></td>
-        <td><code>tabIcoChannelSelected.png</code></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td rowspan="2">6</td>
-        <td>찾기</td>
-        <td><code>-ios-recommendees-normal-icon-image</code></td>
-        <td><code>tabIcoFind.png</code></td>
-        <td rowspan="2">글로벌 (3탭)</td>
-    </tr>
-    <tr>
-        <td>찾기 탭 선택</td>
-        <td><code>-ios-recommendees-selected-icon-image</code></td>
-        <td><code>tabIcoFindSelected.png</code></td>
-    </tr>
-    <tr>
-        <td rowspan="2">7</td>
-        <td>피코마 탭 (만화)</td>
-        <td><code>-ios-piccoma-normal-icon-image</code></td>
-        <td><code>tabIcoPiccoma.png</code></td>
-        <td rowspan="2">일본 (3탭)</td>
-    </tr>
-    <tr>
-        <td>피코마 탭 (만화) 선택</td>
-        <td><code>-ios-piccoma-selected-icon-image</code></td>
-        <td><code>tabIcoPiccomaSelected.png</code></td>
-    </tr>
-    <tr>
-        <td rowspan="2">8</td>
-        <td>게임 탭</td>
-        <td><code>-ios-game-normal-icon-image</code></td>
-        <td><code>tabIcoGamecenter.png</code></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>게임 탭 선택</td>
-        <td><code>-ios-game-selected-icon-image</code></td>
-        <td><code>tabIcoGamecenterSelected.png</code></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td rowspan="2">9</td>
-        <td>더보기 탭</td>
-        <td><code>-ios-more-normal-icon-image</code></td>
-        <td><code>tabIcoMore.png</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>더보기 탭 선택</td>
-        <td><code>-ios-more-selected-icon-image</code></td>
-        <td><code>tabIcoMoreSelected.png</code></td>
-        <td></td>
-    </tr>
+	<thead>
+	    <tr>
+	        <th>스타일명</th>
+	        <th colspan="2">설명</th>
+	        <th>요소</th>
+	        <th>리소스명</th>
+	        <th>비고</th>
+	    </tr>
+	</thead>
+	<tbody>
+	    <tr>
+	        <td rowspan="4">[[TabBarTitleStyle1-V4]]<br>탭 메뉴 텍스트</td>
+	        <td rowspan="4">1</td>
+	        <td>텍스트 색상</td>
+	        <td><code>-ios-text-color</code></td>
+	        <td><code>#FEC7C7</code></td>
+	        <td></td>
+	    </tr>
+	    <tr>
+	        <td>텍스트 투명도</td>
+	        <td><code>-ios-text-alpha 1.0;</code></td>
+	        <td><code>1.0</code></td>
+	        <td></td>
+	    </tr>
+	    <tr>
+	        <td>텍스트 선택 컬러</td>
+	        <td><code>-ios-selected-text-color #E67373;</code></td>
+	        <td><code>#E67373</code></td>
+	        <td></td>
+	    </tr>
+	    <tr>
+	        <td>텍스트 선택 투명도</td>
+	        <td><code>-ios-selected-text-alpha 1.0;</code></td>
+	        <td><code>1.0</code></td>
+	        <td></td>
+	    </tr>
+	    <tr>
+	        <td rowspan="17">[[TabBarItemStyle1-V4]]<br>탭 메뉴 아이템</td>
+	        <td rowspan="3">2</td>
+	        <td>배경 이미지</td>
+	        <td><code>-ios-background-image</code></td>
+	        <td><code>tabBgImage.png</code></td>
+	        <td><strong>높이 49pt 고정 (필수)</strong><br>*stretchable image</td>
+	    </tr>
+	    <tr>
+	        <td>가로 1타입</td>
+	        <td><code>-ios-landscape-background-image</code></td>
+	        <td><code>tabBgImageLandscape01.png</code></td>
+	        <td rowspan="2">배경 이미지로 제작시</td>
+	    </tr>
+	    <tr>
+	        <td>가로 2타입</td>
+	        <td><code>-ios-landscape-568h-background-image</code></td>
+	        <td><code>tabBgImageLandscape02.png</code></td>
+	    </tr>
+	    <tr>
+	        <td rowspan="2">3</td>
+	        <td>친구 탭</td>
+	        <td><code>-ios-friends-normal-icon-image</code></td>
+	        <td><code>tabIcoFriends.png</code></td>
+	        <td rowspan="2">아이콘 높이가 탭바 배 경보다 크지 않게 제작 권장</td>
+	    </tr>
+	    <tr>
+	        <td>친구 탭 선택</td>
+	        <td><code>-ios-friends-selected-icon-image</code></td>
+	        <td><code>tabIcoFriendsSelected.png</code></td>
+	    </tr>
+	    <tr>
+	        <td rowspan="2">4</td>
+	        <td>채팅 탭</td>
+	        <td><code>-ios-chats-normal-icon-image</code></td>
+	        <td><code>tabIcoChats.png</code></td>
+	        <td></td>
+	    </tr>
+	    <tr>
+	        <td>채팅 탭 선택</td>
+	        <td><code>-ios-chats-selected-icon-image</code></td>
+	        <td><code>tabIcoChatsSelected.png</code></td>
+	        <td></td>
+	    </tr>
+	    <tr>
+	        <td rowspan="2">5</td>
+	        <td>채널 탭</td>
+	        <td><code>-ios-channel-normal-icon-image</code></td>
+	        <td><code>tabIcoChannel.png</code></td>
+	        <td></td>
+	    </tr>
+	    <tr>
+	        <td>채널 탭 선택</td>
+	        <td><code>-ios-channel-selected-icon-image</code></td>
+	        <td><code>tabIcoChannelSelected.png</code></td>
+	        <td></td>
+	    </tr>
+	    <tr>
+	        <td rowspan="2">6</td>
+	        <td>찾기</td>
+	        <td><code>-ios-recommendees-normal-icon-image</code></td>
+	        <td><code>tabIcoFind.png</code></td>
+	        <td rowspan="2">글로벌 (3탭)</td>
+	    </tr>
+	    <tr>
+	        <td>찾기 탭 선택</td>
+	        <td><code>-ios-recommendees-selected-icon-image</code></td>
+	        <td><code>tabIcoFindSelected.png</code></td>
+	    </tr>
+	    <tr>
+	        <td rowspan="2">7</td>
+	        <td>피코마 탭 (만화)</td>
+	        <td><code>-ios-piccoma-normal-icon-image</code></td>
+	        <td><code>tabIcoPiccoma.png</code></td>
+	        <td rowspan="2">일본 (3탭)</td>
+	    </tr>
+	    <tr>
+	        <td>피코마 탭 (만화) 선택</td>
+	        <td><code>-ios-piccoma-selected-icon-image</code></td>
+	        <td><code>tabIcoPiccomaSelected.png</code></td>
+	    </tr>
+	    <tr>
+	        <td rowspan="2">8</td>
+	        <td>게임 탭</td>
+	        <td><code>-ios-game-normal-icon-image</code></td>
+	        <td><code>tabIcoGamecenter.png</code></td>
+	        <td></td>
+	    </tr>
+	    <tr>
+	        <td>게임 탭 선택</td>
+	        <td><code>-ios-game-selected-icon-image</code></td>
+	        <td><code>tabIcoGamecenterSelected.png</code></td>
+	        <td></td>
+	    </tr>
+	    <tr>
+	        <td rowspan="2">9</td>
+	        <td>더보기 탭</td>
+	        <td><code>-ios-more-normal-icon-image</code></td>
+	        <td><code>tabIcoMore.png</code></td>
+	        <td></td>
+	    </tr>
+	    <tr>
+	        <td>더보기 탭 선택</td>
+	        <td><code>-ios-more-selected-icon-image</code></td>
+	        <td><code>tabIcoMoreSelected.png</code></td>
+	        <td></td>
+	    </tr>
+	</tbody>
 </table>
 
 
 ### 프로필 이미지
 <table>
-    <tr>
-        <th>스타일명</th>
-        <th colspan="2">설명</th>
-        <th>요소</th>
-        <th>리소스명</th>
-        <th>비고</th>
-    </tr>
-    <tr>
-        <td rowspan="15">[[DefaultProfileStyle1-V4]]<br>프로필 썸네일 스타일</td>
-        <td rowspan="3">1</td>
-        <td rowspan="3">친구목록 프로필 & 채팅방 프로필</td>
-        <td><code>-ios-profile-small-image</code></td>
-        <td><code>profileImgFriend.png</code></td>
-        <td rowspan="3">프로필 썸네일 3타입 모두 적용시 랜덤하게 프로필에 노출 됨</td>
-    </tr>
-    <tr>
-        <td><code>-ios-profile-small-image-second</code></td>
-        <td><code>profileImgFriend01.png</code></td>
-    </tr>
-    <tr>
-        <td><code>-ios-profile-small-image-third</code></td>
-        <td><code>profileImgFriend02.png</code></td>
-    </tr>
-    <tr>
-        <td rowspan="3">2</td>
-        <td rowspan="3">채팅목록 프로필</td>
-        <td><code>-ios-chat-small-image</code></td>
-        <td><code>profileImgChat.png</code></td>
-        <td rowspan="3">프로필 썸네일 3타입 모두 적용시 랜덤하게 프로필에 노출 됨</td>
-    </tr>
-    <tr>
-        <td><code>-ios-chat-small-image-second</code></td>
-        <td><code>profileImgChat01.png</code></td>
-    </tr>
-    <tr>
-        <td><code>-ios-chat-small-image-third</code></td>
-        <td><code>profileImgChat02.png</code></td>
-    </tr>
-    <tr>
-        <td rowspan="3">3</td>
-        <td rowspan="3">미니프로필</td>
-        <td><code>-ios-profile-large-image</code></td>
-        <td><code>profileImgMini.png</code></td>
-        <td rowspan="3">프로필 썸네일 3타입 모두 적용시 랜덤하게 프로필에 노출 됨</td>
-    </tr>
-    <tr>
-        <td><code>-ios-profile-large-image-second</code></td>
-        <td><code>profileImgMini01.png</code></td>
-    </tr>
-    <tr>
-        <td><code>-ios-profile-large-image-third</code></td>
-        <td><code>profileImgMini02.png</code></td>
-    </tr>
-    <tr>
-        <td rowspan="2">4</td>
-        <td rowspan="3">그룹채팅 프로필</td>
-        <td><code>-ios-groupchat-small-image</code></td>
-        <td><code>profileImgGroupchat02.png</code></td>
-        <td rowspan="3">프로필 썸네일 3타입 모두 적용시 랜덤하게 프로필에 노출 됨<br>그룹프로필 이미지는 iPhone 4 이전 버전 만 지원</td>
-    </tr>
-    <tr>
-        <td><code>-ios-groupchat-chat-image</code></td>
-        <td><code>profileImgGroupchat01.png</code></td>
-    </tr>
-    <tr>
-        <td>5</td>
-        <td><code>-ios-groupchat-large-image</code></td>
-        <td><code>profileImgGroup.png</code></td>
-    </tr>
-    <tr>
-        <td rowspan="3">6</td>
-        <td rowspan="3">친구 그룹 프로필</td>
-        <td><code>-ios-friendgroup-image</code></td>
-        <td><code>profileImgFriendgroup.png</code></td>
-        <td rowspan="3">프로필 썸네일 3타입 모두 적용시 랜덤하게 프로필에 노출 됨</td>
-    </tr>
-    <tr>
-        <td><code>-ios-friendgroup-image-second</code></td>
-        <td><code>profileImgFriendgroup01.png</code></td>
-    </tr>
-    <tr>
-        <td><code>-ios-friendgroup-image-third</code></td>
-        <td><code>profileImgFriendgroup02.png</code></td>
-    </tr>
+	<thead>
+	    <tr>
+	        <th>스타일명</th>
+	        <th colspan="2">설명</th>
+	        <th>요소</th>
+	        <th>리소스명</th>
+	        <th>비고</th>
+	    </tr>
+	</thead>
+	<tbody>
+	    <tr>
+	        <td rowspan="15">[[DefaultProfileStyle1-V4]]<br>프로필 썸네일 스타일</td>
+	        <td rowspan="3">1</td>
+	        <td rowspan="3">친구목록 프로필 & 채팅방 프로필</td>
+	        <td><code>-ios-profile-small-image</code></td>
+	        <td><code>profileImgFriend.png</code></td>
+	        <td rowspan="3">프로필 썸네일 3타입 모두 적용시 랜덤하게 프로필에 노출 됨</td>
+	    </tr>
+	    <tr>
+	        <td><code>-ios-profile-small-image-second</code></td>
+	        <td><code>profileImgFriend01.png</code></td>
+	    </tr>
+	    <tr>
+	        <td><code>-ios-profile-small-image-third</code></td>
+	        <td><code>profileImgFriend02.png</code></td>
+	    </tr>
+	    <tr>
+	        <td rowspan="3">2</td>
+	        <td rowspan="3">채팅목록 프로필</td>
+	        <td><code>-ios-chat-small-image</code></td>
+	        <td><code>profileImgChat.png</code></td>
+	        <td rowspan="3">프로필 썸네일 3타입 모두 적용시 랜덤하게 프로필에 노출 됨</td>
+	    </tr>
+	    <tr>
+	        <td><code>-ios-chat-small-image-second</code></td>
+	        <td><code>profileImgChat01.png</code></td>
+	    </tr>
+	    <tr>
+	        <td><code>-ios-chat-small-image-third</code></td>
+	        <td><code>profileImgChat02.png</code></td>
+	    </tr>
+	    <tr>
+	        <td rowspan="3">3</td>
+	        <td rowspan="3">미니프로필</td>
+	        <td><code>-ios-profile-large-image</code></td>
+	        <td><code>profileImgMini.png</code></td>
+	        <td rowspan="3">프로필 썸네일 3타입 모두 적용시 랜덤하게 프로필에 노출 됨</td>
+	    </tr>
+	    <tr>
+	        <td><code>-ios-profile-large-image-second</code></td>
+	        <td><code>profileImgMini01.png</code></td>
+	    </tr>
+	    <tr>
+	        <td><code>-ios-profile-large-image-third</code></td>
+	        <td><code>profileImgMini02.png</code></td>
+	    </tr>
+	    <tr>
+	        <td rowspan="2">4</td>
+	        <td rowspan="3">그룹채팅 프로필</td>
+	        <td><code>-ios-groupchat-small-image</code></td>
+	        <td><code>profileImgGroupchat02.png</code></td>
+	        <td rowspan="3">프로필 썸네일 3타입 모두 적용시 랜덤하게 프로필에 노출 됨<br>그룹프로필 이미지는 iPhone 4 이전 버전 만 지원</td>
+	    </tr>
+	    <tr>
+	        <td><code>-ios-groupchat-chat-image</code></td>
+	        <td><code>profileImgGroupchat01.png</code></td>
+	    </tr>
+	    <tr>
+	        <td>5</td>
+	        <td><code>-ios-groupchat-large-image</code></td>
+	        <td><code>profileImgGroup.png</code></td>
+	    </tr>
+	    <tr>
+	        <td rowspan="3">6</td>
+	        <td rowspan="3">친구 그룹 프로필</td>
+	        <td><code>-ios-friendgroup-image</code></td>
+	        <td><code>profileImgFriendgroup.png</code></td>
+	        <td rowspan="3">프로필 썸네일 3타입 모두 적용시 랜덤하게 프로필에 노출 됨</td>
+	    </tr>
+	    <tr>
+	        <td><code>-ios-friendgroup-image-second</code></td>
+	        <td><code>profileImgFriendgroup01.png</code></td>
+	    </tr>
+	    <tr>
+	        <td><code>-ios-friendgroup-image-third</code></td>
+	        <td><code>profileImgFriendgroup02.png</code></td>
+	    </tr>
+	</tbody>
 </table>
 
 
@@ -388,7 +408,7 @@
     </thead>
     <tbody>
         <tr>
-            <td rowspan="6">TableViewSectionHeaderStyle1-V4<br>친구 목록 섹션 타이틀</td>
+            <td rowspan="6">[[TableViewSectionHeaderStyle1-V4]]<br>친구 목록 섹션 타이틀</td>
             <td rowspan="2">1</td>
             <td>리스트 타이틀 배경 색상</td>
             <td>background-color</td>
