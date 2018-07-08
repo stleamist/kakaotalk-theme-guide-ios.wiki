@@ -427,7 +427,7 @@
             <td></td>
         </tr>
         <tr>
-            <td rowspan="16">TableViewCellStyle1-1-V4 친구 목록 셀</td>
+            <td rowspan="16">TableViewCellStyle1-1-V4<br>친구 목록 셀</td>
             <td rowspan="2">4</td>
             <td>선 색상</td>
             <td>border-color</td>
