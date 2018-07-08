@@ -33,7 +33,8 @@
         <th>비고</th>
     </tr>
     <tr>
-        <td rowspan="5">[[ManifestStyle]] <br/>기본정보</td>
+        <td rowspan="5">[[ManifestStyle]]
+<br/>기본정보</td>
         <td>테마 ID</td>
         <td><code>-kakaotalk-theme-id</code></td>
         <td><code>com.kakao.talk.theme.apeachios</code></td>
@@ -196,3 +197,35 @@
         <td><code>tabBgImageLandscape02.png</code></td>
     </tr>
 </table>
+
+
+## STEP3 리소스 수정
+### 1) 테마명 변경하기
+`KakaoTalk.css` 파일의 최상단에 있는 `ManifestStyle`의 요소에 테마이름, 테마 버전, 테마 URL, 제작자 이름 등 붉은색으로 표시된 부분을 자신이 제작한  테마에 맞게 수정하시면 됩니다.  
+해당 요소는 카카오톡 앱의 ‘더보기>설정>테마 설정’ 화면에 그대로 표시됩니다.
+
+``` css
+ ManifestStyle 
+{
+    -kakaotalk-theme-id: url(‘com.kakao.talk.apeach’);
+    -kakaotalk-theme-name: url('Apeach');
+    -kakaotalk-theme-version: url(‘7.0.0’);
+    -kakaotalk-theme-url: url('http://www.kakao.com');
+    -kakaotalk-author-name: url('Kakao Corp.');
+}
+```
+참조. [STEP2 변경가능 리소스>테마정보](#테마정보)
+
+### 2) 이미지 수정하기
+
+상단의 변경 가능한 리소스를 참조하셔서, 변경하고자 하는 이미지를 동일한 파일명으로 교체하실 수 있습니다.  
+css에 좌표를 기술할 때는 3gs크기 기준으로 기술하며, 고정으로 표시된 이미지는 사이즈 변경이 불가 합니다.  
+A. 좌표를 가로, 세로 모두 지정한 경우 : 해당 경우는 말풍선에만 해당하며, 말풍선 안에 들어가는 컨텐츠의 양에 따라서 상하좌우로 늘어납니다.  
+B. 좌표를 한쪽만 지정한 경우 : 보통 가로사이즈만 수치를 입력하며 세로사이즈를 0으로 입력하면 고정되므로, 이미지가 가로로만 늘어납니다.  
+
+### 3) 사파리에서 설치
+1. 테마 수정이 완료되면 CSS 파일과 이미지 폴더를 ZIP 파일로 압축합니다. 
+2. ZIP 파일의 확장자를 ktheme로 변경합니다. (테마명.ktheme) 
+3. 압축된 테마 파일을 외부에서 다운로드 할 수 있는 곳에 업로드 합니다. 
+4. 업로드한 URL을 사파리 주소창에 입력 or 링크를 선택하시면 <카카오톡으로 열기> 버튼이 활성화 됩니다.
+5. <카카오톡으로 열기> 를 선택하시면 테마가 설치됩니다.
