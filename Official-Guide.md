@@ -447,7 +447,7 @@
             <td></td>
         </tr>
         <tr>
-            <td rowspan="16">TableViewCellStyle1-1-V4<br>친구 목록 셀</td>
+            <td rowspan="16">[[TableViewCellStyle1-1-V4]]<br>친구 목록 셀</td>
             <td rowspan="2">4</td>
             <td>선 색상</td>
             <td>border-color</td>
@@ -585,7 +585,7 @@
             <td>채팅/친구 플로팅 동일</td>
         </tr>
         <tr>
-            <td rowspan="2">BackgroundStyle3-V4<br>배경 이미지</td>
+            <td rowspan="2">[[BackgroundStyle3-V4]]<br>배경 이미지</td>
             <td rowspan="2">2</td>
             <td>배경 색상</td>
             <td>background-color</td>
@@ -713,7 +713,7 @@
             <td></td>
         </tr>
         <tr>
-            <td rowspan="3">ChatBubbleStyle1-V4<br>채팅 탭 플로팅 메뉴</td>
+            <td rowspan="3">[[ChatBubbleStyle1-V4]]<br>채팅 탭 플로팅 메뉴</td>
             <td rowspan="3">6</td>
             <td>플로팅 버튼 배경</td>
             <td>-ios-background-image</td>
@@ -733,7 +733,7 @@
             <td>채팅/친구 플로팅 동일</td>
         </tr>
         <tr>
-            <td rowspan="2">BackgroundStyle4-V4<br>배경 이미지</td>
+            <td rowspan="2">[[BackgroundStyle4-V4]]<br>배경 이미지</td>
             <td rowspan="2">7</td>
             <td>배경 색상</td>
             <td>background-color</td>
@@ -891,7 +891,7 @@
             <td>top, left, bottom, right</td>
         </tr>
         <tr>
-            <td rowspan="10">ChatMessageCellStyle2-V4<br>말풍선 스타일 받은 메세지 (수신)</td>
+            <td rowspan="10">[[ChatMessageCellStyle2-V4]]<br>말풍선 스타일 받은 메세지 (수신)</td>
             <td rowspan="2">7</td>
             <td>수신 배경 이미지</td>
             <td>-ios-background-image</td>
@@ -957,7 +957,7 @@
             <td>top, left, bottom, right</td>
         </tr>
         <tr>
-            <td rowspan="2">BackgroundStyle5-V4<br>배경 이미지</td>
+            <td rowspan="2">[[BackgroundStyle5-V4]]<br>배경 이미지</td>
             <td rowspan="2">13</td>
             <td>배경 색상</td>
             <td>background-color</td>
@@ -1224,7 +1224,7 @@
             <td></td>
         </tr>
         <tr>
-            <td rowspan="2">RecommendeesFriendsHeaderButt onBarIconStyle1-V4<br>찾기 상단 탭 이미지</td>
+            <td rowspan="2">[[RecommendeesFriendsHeaderButt onBarIconStyle1-V4]]<br>찾기 상단 탭 이미지</td>
             <td>3</td>
             <td>찾기 아이콘</td>
             <td>-ios-idsearch-icon-image</td>
@@ -1239,7 +1239,7 @@
             <td></td>
         </tr>
         <tr>
-            <td rowspan="6">ButtonStyle6-V4<br>친구 추가 버튼</td>
+            <td rowspan="6">[[ButtonStyle6-V4]]<br>친구 추가 버튼</td>
             <td rowspan="6">5</td>
             <td>버튼 배경 이미지</td>
             <td>-ios-background-image</td>
@@ -1277,7 +1277,7 @@
             <td>top, left, bottom, right</td>
         </tr>
         <tr>
-            <td rowspan="2">BackgroundStyle6-V4<br>배경이미지</td>
+            <td rowspan="2">[[BackgroundStyle6-V4]]<br>배경이미지</td>
             <td rowspan="2">6</td>
             <td>배경 색상</td>
             <td>background-color</td>
@@ -1314,7 +1314,7 @@
             <td></td>
         </tr>
         <tr>
-            <td rowspan="2">MessageNotificationBarNameLabelStyle1-V4<br>이름 텍스트 색상</td>
+            <td rowspan="2">[[MessageNotificationBarNameLabelStyle1-V4]]<br>이름 텍스트 색상</td>
             <td rowspan="2">2</td>
             <td>이름 텍스트 색상</td>
             <td>-ios-text-color</td>
@@ -1328,7 +1328,7 @@
             <td></td>
         </tr>
         <tr>
-            <td rowspan="2">MessageNotificationBarMessageLabelStyle1-V4<br>내용 텍스트 색상</td>
+            <td rowspan="2">[[MessageNotificationBarMessageLabelStyle1-V4]]<br>내용 텍스트 색상</td>
             <td rowspan="2">3</td>
             <td>내용 텍스트 색상</td>
             <td>-ios-text-color</td>
@@ -1366,7 +1366,7 @@
             <td></td>
         </tr>
         <tr>
-            <td rowspan="2">SimpleMessageNotificationBarNam eLabelStyle1-V4<br>이름 텍스트 색상</td>
+            <td rowspan="2">[[SimpleMessageNotificationBarNam eLabelStyle1-V4]]<br>이름 텍스트 색상</td>
             <td rowspan="2">2</td>
             <td>이름 텍스트 색상</td>
             <td>-ios-text-color</td>
@@ -1380,7 +1380,7 @@
             <td></td>
         </tr>
         <tr>
-            <td rowspan="2">SimpleMessageNotificationBarMess ageLabelStyle1-V4<br>내용 텍스트 색상</td>
+            <td rowspan="2">[[SimpleMessageNotificationBarMess ageLabelStyle1-V4]]<br>내용 텍스트 색상</td>
             <td rowspan="2">3</td>
             <td>내용 텍스트 색상</td>
             <td>-ios-text-color</td>
@@ -1423,7 +1423,7 @@
             <td>passlockBgImage.png</td>
         </tr>
         <tr>
-            <td rowspan="5">PasscodeTitleLabelStyle1-V4<br>타이틀 텍스트</td>
+            <td rowspan="5">[[PasscodeTitleLabelStyle1-V4]]<br>타이틀 텍스트</td>
             <td rowspan="5">2</td>
             <td>텍스트 색상</td>
             <td>-ios-text-color</td>
@@ -1455,7 +1455,7 @@
             <td></td>
         </tr>
         <tr>
-            <td rowspan="5">PasscodeDescLabelStyle1-V4<br>내용 텍스트</td>
+            <td rowspan="5">[[PasscodeDescLabelStyle1-V4]]<br>내용 텍스트</td>
             <td rowspan="5">3</td>
             <td>텍스트 색상</td>
             <td>-ios-text-color</td>
