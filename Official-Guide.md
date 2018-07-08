@@ -585,7 +585,7 @@
             <td>채팅/친구 플로팅 동일</td>
         </tr>
         <tr>
-            <td rowspan="2">[[BackgroundStyle3-V4]]<br>배경 이미지</td>
+            <td rowspan="2">[[BackgroundStyle3-V4|BackgroundStyle#backgroundstyle3-v4]]<br>배경 이미지</td>
             <td rowspan="2">2</td>
             <td>배경 색상</td>
             <td>background-color</td>
@@ -733,7 +733,7 @@
             <td>채팅/친구 플로팅 동일</td>
         </tr>
         <tr>
-            <td rowspan="2">[[BackgroundStyle4-V4]]<br>배경 이미지</td>
+            <td rowspan="2">[[BackgroundStyle4-V4|BackgroundStyle#backgroundstyle4-v4]]<br>배경 이미지</td>
             <td rowspan="2">7</td>
             <td>배경 색상</td>
             <td>background-color</td>
@@ -957,7 +957,7 @@
             <td>top, left, bottom, right</td>
         </tr>
         <tr>
-            <td rowspan="2">[[BackgroundStyle5-V4]]<br>배경 이미지</td>
+            <td rowspan="2">[[BackgroundStyle5-V4|BackgroundStyle#backgroundstyle5-v4]]<br>배경 이미지</td>
             <td rowspan="2">13</td>
             <td>배경 색상</td>
             <td>background-color</td>
@@ -1277,7 +1277,7 @@
             <td>top, left, bottom, right</td>
         </tr>
         <tr>
-            <td rowspan="2">[[BackgroundStyle6-V4]]<br>배경이미지</td>
+            <td rowspan="2">[[BackgroundStyle6-V4|BackgroundStyle#backgroundstyle6-v4]]<br>배경이미지</td>
             <td rowspan="2">6</td>
             <td>배경 색상</td>
             <td>background-color</td>
