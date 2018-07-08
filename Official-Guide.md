@@ -82,7 +82,7 @@
         <th>비고</th>
     </tr>
     <tr>
-        <td rowspan="4">[[NavigationBarStyle1-V4]]<br/>상단 타이틀 배경</td>
+        <td rowspan="4">[[NavigationBarStyle1-V4|NavigationBarStyle#NavigationBarStyle1-V4]]<br/>상단 타이틀 배경</td>
         <td rowspan="4">1</td>
         <td>배경색상</td>
         <td><code>background-color</code></td>
