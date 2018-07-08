@@ -3,7 +3,6 @@
 [[Official Guide]] ([PDF](https://t1.kakaocdn.net/kakaocorp/Service/Theme/KakaoTalk/iOS_theme_guide_KR_180103.pdf)) **18/01/03**
 
 ## Selectors
-- [[ManifestStyle]]
 - [[BackgroundStyle]]
     - [[BackgroundStyle1|BackgroundStyle#backgroundstyle1-v4]]
     - [[BackgroundStyle2|BackgroundStyle#backgroundstyle2-v4]]
@@ -23,3 +22,11 @@
     - [[ButtonStyle8|ButtonStyle#buttonstyle8-v4]]
     - [[ButtonStyle9|ButtonStyle#buttonstyle9-v4]]
     - [[ButtonStyle10|ButtonStyle#buttonstyle10-v4]]
+- [[ChatBubbleStyle]]
+- [[DefaultProfileStyle]]
+- [[FriendBubbleStyle]]
+- [[ManifestStyle]]
+- [[NavigationBarStyle]]
+- [[NavigationItemTitleStyle]]
+- [[TabBarTitleStyle]]
+- [[TabBarItemStyle]]
