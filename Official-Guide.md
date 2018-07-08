@@ -536,11 +536,11 @@
 <table>
     <thead>
         <tr>
-            <td>스타일명</td>
-            <td colspan="2">설명</td>
-            <td>요소</td>
-            <td>리소스명</td>
-            <td>비고</td>
+            <th>스타일명</th>
+            <th colspan="2">설명</th>
+            <th>요소</th>
+            <th>리소스명</th>
+            <th>비고</th>
         </tr>
     </thead>
     <tbody>
@@ -585,11 +585,11 @@
 <table>
     <thead>
         <tr>
-            <td>스타일명</td>
-            <td colspan="2">설명</td>
-            <td>요소</td>
-            <td>리소스명</td>
-            <td>비고</td>
+            <th>스타일명</th>
+            <th colspan="2">설명</th>
+            <th>요소</th>
+            <th>리소스명</th>
+            <th>비고</th>
         </tr>
     </thead>
 	<tbody>
@@ -733,11 +733,11 @@
 <table>
     <thead>
         <tr>
-            <td>스타일명</td>
-            <td colspan="2">설명</td>
-            <td>요소</td>
-            <td>리소스명</td>
-            <td>비고</td>
+            <th>스타일명</th>
+            <th colspan="2">설명</th>
+            <th>요소</th>
+            <th>리소스명</th>
+            <th>비고</th>
         </tr>
     </thead>
 	<tbody>
@@ -796,11 +796,11 @@
 <table>
     <thead>
         <tr>
-            <td>스타일명</td>
-            <td colspan="2">설명</td>
-            <td>요소</td>
-            <td>리소스명</td>
-            <td>비고</td>
+            <th>스타일명</th>
+            <th colspan="2">설명</th>
+            <th>요소</th>
+            <th>리소스명</th>
+            <th>비고</th>
         </tr>
     </thead>
 	<tbody>
@@ -957,11 +957,11 @@
 <table>
     <thead>
         <tr>
-            <td>스타일명</td>
-            <td colspan="2">설명</td>
-            <td>요소</td>
-            <td>리소스명</td>
-            <td>비고</td>
+            <th>스타일명</th>
+            <th colspan="2">설명</th>
+            <th>요소</th>
+            <th>리소스명</th>
+            <th>비고</th>
         </tr>
     </thead>
 	<tbody>
@@ -1038,11 +1038,11 @@
 <table>
     <thead>
         <tr>
-            <td>스타일명</td>
-            <td colspan="2">설명</td>
-            <td>요소</td>
-            <td>리소스명</td>
-            <td>비고</td>
+            <th>스타일명</th>
+            <th colspan="2">설명</th>
+            <th>요소</th>
+            <th>리소스명</th>
+            <th>비고</th>
         </tr>
     </thead>
 	<tbody>
@@ -1156,11 +1156,11 @@
 <table>
     <thead>
         <tr>
-            <td>스타일명</td>
-            <td colspan="2">설명</td>
-            <td>요소</td>
-            <td>리소스명</td>
-            <td>비고</td>
+            <th>스타일명</th>
+            <th colspan="2">설명</th>
+            <th>요소</th>
+            <th>리소스명</th>
+            <th>비고</th>
         </tr>
     </thead>
 	<tbody>
@@ -1277,11 +1277,11 @@
 <table>
     <thead>
         <tr>
-            <td>스타일명</td>
-            <td colspan="2">설명</td>
-            <td>요소</td>
-            <td>리소스명</td>
-            <td>비고</td>
+            <th>스타일명</th>
+            <th colspan="2">설명</th>
+            <th>요소</th>
+            <th>리소스명</th>
+            <th>비고</th>
         </tr>
     </thead>
 	<tbody>
@@ -1329,11 +1329,11 @@
 <table>
     <thead>
         <tr>
-            <td>스타일명</td>
-            <td colspan="2">설명</td>
-            <td>요소</td>
-            <td>리소스명</td>
-            <td>비고</td>
+            <th>스타일명</th>
+            <th colspan="2">설명</th>
+            <th>요소</th>
+            <th>리소스명</th>
+            <th>비고</th>
         </tr>
     </thead>
 	<tbody>
@@ -1381,11 +1381,11 @@
 <table>
     <thead>
         <tr>
-            <td>스타일명</td>
-            <td colspan="2">설명</td>
-            <td>요소</td>
-            <td>리소스명</td>
-            <td>비고</td>
+            <th>스타일명</th>
+            <th colspan="2">설명</th>
+            <th>요소</th>
+            <th>리소스명</th>
+            <th>비고</th>
         </tr>
     </thead>
 	<tbody>
@@ -1474,11 +1474,11 @@
 <table>
     <thead>
         <tr>
-            <td>스타일명</td>
-            <td colspan="2">설명</td>
-            <td>요소</td>
-            <td>리소스명</td>
-            <td>비고</td>
+            <th>스타일명</th>
+            <th colspan="2">설명</th>
+            <th>요소</th>
+            <th>리소스명</th>
+            <th>비고</th>
         </tr>
     </thead>
 	<tbody>
