@@ -140,3 +140,40 @@
         <td></td>
     </tr>
 </table>
+
+### 탭 메뉴
+<table>
+    <tr>
+        <th>스타일명</th>
+        <th colspan="2">설명</th>
+        <th>요소</th>
+        <th>리소스명</th>
+        <th>비고</th>
+    </tr>
+    <tr>
+        <td rowspan="4">[[TabBarTitleStyle1-V4]]<br/>탭 메뉴 텍스트</td>
+        <td rowspan="4">1</td>
+        <td>텍스트 색상</td>
+        <td><code>-ios-text-color</code></td>
+        <td><code>#FEC7C7</code></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>텍스트 투명도</td>
+        <td><code>-ios-text-alpha 1.0;</code></td>
+        <td><code>1.0</code></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>텍스트 선택 컬러</td>
+        <td><code>-ios-selected-text-color #E67373;</code></td>
+        <td><code>#E67373</code></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>텍스트 선택 투명도</td>
+        <td><code>-ios-selected-text-alpha 1.0;</code></td>
+        <td><code>1.0</code></td>
+        <td></td>
+    </tr>
+</table>
