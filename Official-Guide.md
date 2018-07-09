@@ -1574,7 +1574,7 @@
         <tr>
             <td>5</td>
             <td>삭제버튼</td>
-            <td>-ios-keypad—delete-normal-image</td>
+            <td>-ios-keypad-delete-normal-image</td>
             <td>passlockIcoDelete.png</td>
             <td>선택프레스 36pt * 36pt</td>
         </tr>
